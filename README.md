@@ -98,7 +98,7 @@ The full technical reference — project structure, database notes, seeded accou
 **Rizwan Ahmed** — BS Software Engineering, MUST · Digital forensics practitioner in training
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ehram28-0f1a12?style=flat-square&logo=github&logoColor=39d353)](https://github.com/Ehram28)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5b7?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5b7?style=flat-square&logo=vercel&logoColor=white)](https://ehram-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-a42b9a295)
 [![Email](https://img.shields.io/badge/Email-ehram0506%40gmail.com-e6edf3?style=flat-square&logo=gmail&logoColor=black)](mailto:ehram0506@gmail.com)
 
